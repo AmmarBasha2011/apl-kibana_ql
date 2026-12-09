@@ -1,20 +1,20 @@
 {
-  "name": "kibana_ql",
-  "package": "kibana_ql",
-  "version": "1.0.0",
-  "title": "مكتبة kibana_ql — مكتبة kibana_ql للغة APL للغة APL",
-  "description": "مكتبة kibana_ql للغة APL. كلمات عربية للغة APL تلف حزمة kibana_ql.",
-  "entry": "kibana_ql_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kibana_ql"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kibana_ql"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kibana_ql"
+ "name": "kibana_ql",
+ "package": "kibana_ql",
+ "version": "1.0.0",
+ "title": "مكتبة kibana_ql للغة APL",
+ "description": "مكتبة kibana_ql للغة APL. كلمات عربية للغة APL تلف حزمة kibana_ql.",
+ "entry": "kibana_ql_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kibana_ql"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kibana_ql"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kibana_ql"
 }
